@@ -29,7 +29,9 @@
 		"eslint-plugin-import": "^2.26.0",
 		"eslint-plugin-jsx-a11y": "^6.6.1",
 		"eslint-plugin-react": "^7.31.10",
+		"eslint-plugin-react-hooks": "^4.3.0",
 		"eslint-webpack-plugin": "^3.2.0",
+		"postcss": "^8.4.29",
 		"stylelint-config-recommended": "^14.0.0",
 		"stylelint-config-recommended-scss": "^14.0.0",
 		"stylelint-config-sass-guidelines": "^11.1.0",
@@ -38,6 +40,7 @@
 	},
 	"peerDependencies": {
 		"eslint": "^8.26.0",
-		"stylelint": "~16.12.0"
+		"stylelint": "~16.12.0",
+		"webpack": "^5.0.0"
 	}
 }
